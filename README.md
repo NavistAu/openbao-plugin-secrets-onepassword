@@ -341,6 +341,17 @@ project follows the [Contributor Covenant](CODE_OF_CONDUCT.md).
 Report vulnerabilities through GitHub private security advisories on
 this repository. See [SECURITY.md](SECURITY.md) for the full policy.
 
+## Navist Secrets Ecosystem
+
+Part of the **[Navist Secrets Ecosystem](https://navist.com.au/secrets)**:
+
+- **[shuhi](https://github.com/NavistAu/shuhi)** — least-privilege secret injector, trust review TUI, and leak auditor for agents.
+- **[inkan](https://github.com/NavistAu/inkan)** — purpose-built macOS Touch ID approval UI for agent secret requests.
+- **[ffsop](https://github.com/NavistAuLabs/ffsop)** — fast local 1Password reader & batched writer wired to `inkan`.
+- **[daihitsu](https://github.com/NavistAu/daihitsu)** — USB HID hardware keyboard dongle (`hitsu`) for isolated consoles (Proxmox, PiKVM, BIOS).
+- **[ironbark](https://github.com/NavistAu/ironbark)** — OpenBao-backed secrets & policy broker.
+- **[openbao-plugin-secrets-voidstar](https://github.com/NavistAu/openbao-plugin-secrets-voidstar)** — OpenBao secrets plugin for Voidstar.
+
 ## License
 
 MPL-2.0. See [LICENSE](LICENSE).
