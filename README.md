@@ -343,7 +343,7 @@ this repository. See [SECURITY.md](SECURITY.md) for the full policy.
 
 ## Navist Secrets Ecosystem
 
-Part of the **[Navist Secrets Ecosystem](https://navist.com.au/secrets)**:
+Part of the **[Navist Secrets Ecosystem](https://navist.com.au/case-studies/setec-astronomy)**:
 
 - **[shuhi](https://github.com/NavistAu/shuhi)** — least-privilege secret injector, trust review TUI, and leak auditor for agents.
 - **[inkan](https://github.com/NavistAu/inkan)** — purpose-built macOS Touch ID approval UI for agent secret requests.
